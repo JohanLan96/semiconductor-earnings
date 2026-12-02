@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-01T17:23:09.920Z",
-  "asOfDate": "2026-12-01",
+  "generatedAt": "2026-12-02T22:42:37.796Z",
+  "asOfDate": "2026-12-02",
   "source": "yfinance+official",
   "mode": "full",
   "tickers": null,
@@ -94,7 +94,7 @@
       "primarySource": "yfinance",
       "hasMetrics": true,
       "lastReportedAt": "2026-07-31",
-      "nextReportDate": "2026-12-01",
+      "nextReportDate": "2027-03-04",
       "notes": []
     },
     {
