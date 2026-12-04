@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-02T22:42:37.804Z",
+  "generatedAt": "2026-12-04T01:59:31.674Z",
   "runs": [
     {
       "name": "full-yfinance-primary",
       "command": "node scripts/update-data.mjs",
-      "startedAt": "2026-12-02T22:42:13.848Z",
-      "endedAt": "2026-12-02T22:42:37.803Z",
+      "startedAt": "2026-12-04T01:59:19.553Z",
+      "endedAt": "2026-12-04T01:59:31.673Z",
       "exitCode": 0,
       "stdout": "Generated data/earnings-dashboard.json and data/earnings-dashboard.js using yfinance+official.\nWrote data/last-refresh-report.json.\nRefresh stats: {\"fullSuccess\":24,\"partialSuccess\":1,\"fallback\":0}",
       "stderr": "",
       "refreshReport": {
-        "generatedAt": "2026-12-02T22:42:37.796Z",
-        "asOfDate": "2026-12-02",
+        "generatedAt": "2026-12-04T01:59:31.666Z",
+        "asOfDate": "2026-12-04",
         "source": "yfinance+official",
         "mode": "full",
         "tickers": null,
@@ -54,9 +54,11 @@
             "refreshStatus": "full",
             "primarySource": "yfinance",
             "hasMetrics": true,
-            "lastReportedAt": "2026-10-31",
+            "lastReportedAt": "2026-07-31",
             "nextReportDate": "2027-02-24",
-            "notes": []
+            "notes": [
+              "official: NVIDIA official release link not found on newsroom listing page or cache."
+            ]
           },
           {
             "ticker": "AMD",
@@ -66,7 +68,9 @@
             "hasMetrics": true,
             "lastReportedAt": "2026-09-30",
             "nextReportDate": "2027-02-02",
-            "notes": []
+            "notes": [
+              "official: AMD official release parse incomplete."
+            ]
           },
           {
             "ticker": "AVGO",
@@ -238,7 +242,7 @@
             "refreshStatus": "full",
             "primarySource": "yfinance",
             "hasMetrics": true,
-            "lastReportedAt": "2026-10-31",
+            "lastReportedAt": "2026-07-31",
             "nextReportDate": "2027-02-11",
             "notes": []
           },
