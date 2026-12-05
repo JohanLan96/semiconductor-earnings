@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-04T01:59:31.666Z",
+  "generatedAt": "2026-12-05T09:01:20.108Z",
   "source": "yfinance+official",
-  "asOfDate": "2026-12-04",
+  "asOfDate": "2026-12-05",
   "fxRates": {
-    "asOf": "2026-12-03 00:00 UTC",
+    "asOf": "2026-12-04 00:00 UTC",
     "base": "USD",
     "rates": {
       "USD": 1,
       "TWD": 0.031,
-      "KRW": 0.000757,
-      "JPY": 0.006236,
-      "EUR": 1.082696
+      "KRW": 0.000758,
+      "JPY": 0.006209,
+      "EUR": 1.0801
     },
     "note": "汇率由 Frankfurter 最新中间价换算为 USD，用于跨市场口径统一展示；正式投研场景建议在披露日锁定当日汇率。",
     "source": "Frankfurter",
-    "fetchedAt": "2026-12-04T01:59:19.725Z"
+    "fetchedAt": "2026-12-05T09:01:05.487Z"
   },
   "companies": [
     {
@@ -50,11 +50,11 @@
         "revenue": 96.22,
         "netIncome": 59.69,
         "grossMargin": 75,
-        "eps": null
+        "eps": 2.7
       },
       "fiscalQuarterLabel": "FY2027 Q1",
       "fiscalQuarterDetail": "NVIDIA FY2027 Q1",
-      "lastReportedAt": "2026-07-31",
+      "lastReportedAt": "2026-10-31",
       "nextReportDate": "2027-02-24",
       "refreshMeta": {
         "provider": "yfinance",
@@ -64,27 +64,26 @@
           "official": false,
           "yfinance": true
         },
-        "notes": [
-          "official: NVIDIA official release link not found on newsroom listing page or cache."
-        ],
-        "fetchedAt": "2026-12-04T01:59:19.725Z"
+        "notes": [],
+        "fetchedAt": "2026-12-05T09:01:05.488Z"
       },
       "providerMeta": {
         "primarySource": "yfinance",
         "companyName": "NVIDIA",
-        "marketCap": 3635813790000,
+        "marketCap": 3351845011047.36,
         "currency": "USD",
         "yfinanceIncomeColumns": [
+          "2026-10-31",
           "2026-07-31",
           "2026-04-30",
           "2026-01-31",
           "2025-10-31",
           "2025-07-31"
         ],
-        "fetchedAt": "2026-12-04T01:59:19.725Z",
+        "fetchedAt": "2026-12-05T09:01:05.488Z",
         "sector": null,
         "period": null,
-        "latestStatementDate": "2026-07-31"
+        "latestStatementDate": "2026-10-31"
       },
       "overrideMeta": {
         "used": true,
@@ -124,7 +123,7 @@
         "revenue": 13.38,
         "netIncome": 2.43,
         "grossMargin": 53.9,
-        "eps": null
+        "eps": 1.46
       },
       "fiscalQuarterLabel": "2026 Q1",
       "fiscalQuarterDetail": "AMD 2026 Q1",
@@ -138,10 +137,8 @@
           "official": false,
           "yfinance": true
         },
-        "notes": [
-          "official: AMD official release parse incomplete."
-        ],
-        "fetchedAt": "2026-12-04T01:59:31.356Z"
+        "notes": [],
+        "fetchedAt": "2026-12-05T09:01:20.106Z"
       },
       "overrideMeta": {
         "used": true,
@@ -150,7 +147,7 @@
       "providerMeta": {
         "primarySource": "yfinance",
         "companyName": "Advanced Micro Devices",
-        "marketCap": 811693808966.39,
+        "marketCap": 746666306847.34,
         "currency": "USD",
         "yfinanceIncomeColumns": [
           "2026-09-30",
@@ -159,7 +156,7 @@
           "2025-12-31",
           "2025-09-30"
         ],
-        "fetchedAt": "2026-12-04T01:59:31.356Z",
+        "fetchedAt": "2026-12-05T09:01:20.106Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -198,7 +195,7 @@
         "revenue": 29.59,
         "netIncome": 13.09,
         "grossMargin": 69.1,
-        "eps": null
+        "eps": 2.68
       },
       "fiscalQuarterLabel": "FY2026 Q2",
       "fiscalQuarterDetail": "Broadcom FY2026 Q2",
@@ -213,7 +210,7 @@
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-04T01:59:31.665Z"
+        "fetchedAt": "2026-12-05T09:01:20.107Z"
       },
       "overrideMeta": {
         "used": true,
@@ -222,7 +219,7 @@
       "providerMeta": {
         "primarySource": "yfinance",
         "companyName": "Broadcom",
-        "marketCap": 1642510563949.2,
+        "marketCap": 1514099885617.59,
         "currency": "USD",
         "yfinanceIncomeColumns": [
           "2026-07-31",
@@ -232,7 +229,7 @@
           "2025-07-31",
           "2025-04-30"
         ],
-        "fetchedAt": "2026-12-04T01:59:31.665Z",
+        "fetchedAt": "2026-12-05T09:01:20.107Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-07-31"
@@ -271,7 +268,7 @@
         "revenue": 10.32,
         "netIncome": 1.25,
         "grossMargin": 50.7,
-        "eps": null
+        "eps": 1.17
       },
       "fiscalQuarterLabel": "FY2026 Q2",
       "fiscalQuarterDetail": "Qualcomm FY2026 Q2",
@@ -286,7 +283,7 @@
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-04T01:59:31.665Z"
+        "fetchedAt": "2026-12-05T09:01:20.107Z"
       },
       "overrideMeta": {
         "used": true,
@@ -295,7 +292,7 @@
       "providerMeta": {
         "primarySource": "yfinance",
         "companyName": "Qualcomm",
-        "marketCap": 180862100000,
+        "marketCap": 173307901306.15,
         "currency": "USD",
         "yfinanceIncomeColumns": [
           "2026-09-30",
@@ -306,7 +303,7 @@
           "2025-06-30",
           "2025-03-31"
         ],
-        "fetchedAt": "2026-12-04T01:59:31.665Z",
+        "fetchedAt": "2026-12-05T09:01:20.107Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -345,7 +342,7 @@
         "revenue": 1.44,
         "netIncome": 0.13,
         "grossMargin": 97.1,
-        "eps": null
+        "eps": 0.12
       },
       "fiscalQuarterLabel": "FY2026 Q4",
       "fiscalQuarterDetail": "Arm FY2026 Q4",
@@ -360,7 +357,7 @@
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-04T01:59:31.665Z"
+        "fetchedAt": "2026-12-05T09:01:20.107Z"
       },
       "overrideMeta": {
         "used": true,
@@ -369,7 +366,7 @@
       "providerMeta": {
         "primarySource": "yfinance",
         "companyName": "Arm Holdings",
-        "marketCap": 192204100000,
+        "marketCap": 172687299346.92,
         "currency": "USD",
         "yfinanceIncomeColumns": [
           "2026-09-30",
@@ -378,7 +375,7 @@
           "2025-12-31",
           "2025-09-30"
         ],
-        "fetchedAt": "2026-12-04T01:59:31.665Z",
+        "fetchedAt": "2026-12-05T09:01:20.107Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -417,7 +414,7 @@
         "revenue": 2.74,
         "netIncome": 0.31,
         "grossMargin": 53.1,
-        "eps": null
+        "eps": 0.33
       },
       "fiscalQuarterLabel": "FY2027 Q1",
       "fiscalQuarterDetail": "Marvell FY2027 Q1",
@@ -432,7 +429,7 @@
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-04T01:59:31.665Z"
+        "fetchedAt": "2026-12-05T09:01:20.107Z"
       },
       "overrideMeta": {
         "used": true,
@@ -441,7 +438,7 @@
       "providerMeta": {
         "primarySource": "yfinance",
         "companyName": "Marvell Technology",
-        "marketCap": 145301448100,
+        "marketCap": 136715661275.82,
         "currency": "USD",
         "yfinanceIncomeColumns": [
           "2026-07-31",
@@ -450,7 +447,7 @@
           "2025-10-31",
           "2025-07-31"
         ],
-        "fetchedAt": "2026-12-04T01:59:31.665Z",
+        "fetchedAt": "2026-12-05T09:01:20.107Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-07-31"
@@ -489,7 +486,7 @@
         "revenue": 1.2,
         "netIncome": 0.27,
         "grossMargin": 55.4,
-        "eps": null
+        "eps": 5.51
       },
       "fiscalQuarterLabel": "2026 Q1",
       "fiscalQuarterDetail": "MPS 2026 Q1",
@@ -504,7 +501,7 @@
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-04T01:59:31.665Z"
+        "fetchedAt": "2026-12-05T09:01:20.107Z"
       },
       "overrideMeta": {
         "used": true,
@@ -513,7 +510,7 @@
       "providerMeta": {
         "primarySource": "yfinance",
         "companyName": "Monolithic Power Systems",
-        "marketCap": 71108133120,
+        "marketCap": 65336439843.75,
         "currency": "USD",
         "yfinanceIncomeColumns": [
           "2026-09-30",
@@ -523,7 +520,7 @@
           "2025-09-30",
           "2025-06-30"
         ],
-        "fetchedAt": "2026-12-04T01:59:31.665Z",
+        "fetchedAt": "2026-12-05T09:01:20.107Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -562,7 +559,7 @@
         "revenue": 16.51,
         "netIncome": 3.32,
         "grossMargin": 43,
-        "eps": null
+        "eps": 0.6
       },
       "fiscalQuarterLabel": "2026 Q1",
       "fiscalQuarterDetail": "Intel 2026 Q1",
@@ -577,7 +574,7 @@
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-04T01:59:31.665Z"
+        "fetchedAt": "2026-12-05T09:01:20.107Z"
       },
       "overrideMeta": {
         "used": true,
@@ -586,7 +583,7 @@
       "providerMeta": {
         "primarySource": "yfinance",
         "companyName": "Intel",
-        "marketCap": 335163900000,
+        "marketCap": 310980641078.95,
         "currency": "USD",
         "yfinanceIncomeColumns": [
           "2026-09-30",
@@ -596,7 +593,7 @@
           "2025-09-30",
           "2025-06-30"
         ],
-        "fetchedAt": "2026-12-04T01:59:31.665Z",
+        "fetchedAt": "2026-12-05T09:01:20.107Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -635,7 +632,7 @@
         "revenue": 6.05,
         "netIncome": 2.42,
         "grossMargin": 64.2,
-        "eps": null
+        "eps": 2.62
       },
       "fiscalQuarterLabel": "2026 Q1",
       "fiscalQuarterDetail": "Texas Instruments 2026 Q1",
@@ -650,7 +647,7 @@
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-04T01:59:31.665Z"
+        "fetchedAt": "2026-12-05T09:01:20.107Z"
       },
       "overrideMeta": {
         "used": true,
@@ -659,7 +656,7 @@
       "providerMeta": {
         "primarySource": "yfinance",
         "companyName": "Texas Instruments",
-        "marketCap": 269224148203.08,
+        "marketCap": 257856847702.92,
         "currency": "USD",
         "yfinanceIncomeColumns": [
           "2026-09-30",
@@ -669,7 +666,7 @@
           "2025-09-30",
           "2025-06-30"
         ],
-        "fetchedAt": "2026-12-04T01:59:31.665Z",
+        "fetchedAt": "2026-12-05T09:01:20.107Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -708,7 +705,7 @@
         "revenue": 4.02,
         "netIncome": 1.34,
         "grossMargin": 67.3,
-        "eps": null
+        "eps": 2.74
       },
       "fiscalQuarterLabel": "FY2026 Q2",
       "fiscalQuarterDetail": "Analog Devices FY2026 Q2",
@@ -723,7 +720,7 @@
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-04T01:59:31.665Z"
+        "fetchedAt": "2026-12-05T09:01:20.107Z"
       },
       "overrideMeta": {
         "used": true,
@@ -732,7 +729,7 @@
       "providerMeta": {
         "primarySource": "yfinance",
         "companyName": "Analog Devices",
-        "marketCap": 176606472752.57,
+        "marketCap": 168980183659.56,
         "currency": "USD",
         "yfinanceIncomeColumns": [
           "2026-07-31",
@@ -742,7 +739,7 @@
           "2025-07-31",
           "2025-04-30"
         ],
-        "fetchedAt": "2026-12-04T01:59:31.665Z",
+        "fetchedAt": "2026-12-05T09:01:20.107Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-07-31"
@@ -781,7 +778,7 @@
         "revenue": 1.72,
         "netIncome": 0.31,
         "grossMargin": 41.4,
-        "eps": null
+        "eps": 0.79
       },
       "fiscalQuarterLabel": "2026 Q1",
       "fiscalQuarterDetail": "onsemi 2026 Q1",
@@ -796,7 +793,7 @@
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-04T01:59:31.665Z"
+        "fetchedAt": "2026-12-05T09:01:20.107Z"
       },
       "overrideMeta": {
         "used": true,
@@ -805,7 +802,7 @@
       "providerMeta": {
         "primarySource": "yfinance",
         "companyName": "On Semiconductor",
-        "marketCap": 27853305187.95,
+        "marketCap": 25844596987.11,
         "currency": "USD",
         "yfinanceIncomeColumns": [
           "2026-09-30",
@@ -815,7 +812,7 @@
           "2025-09-30",
           "2025-06-30"
         ],
-        "fetchedAt": "2026-12-04T01:59:31.665Z",
+        "fetchedAt": "2026-12-05T09:01:20.107Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -854,7 +851,7 @@
         "revenue": 1.62,
         "netIncome": 0.4,
         "grossMargin": 65.9,
-        "eps": null
+        "eps": 0.68
       },
       "fiscalQuarterLabel": "FY2026 Q4",
       "fiscalQuarterDetail": "Microchip FY2026 Q4",
@@ -869,7 +866,7 @@
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-04T01:59:31.666Z"
+        "fetchedAt": "2026-12-05T09:01:20.107Z"
       },
       "overrideMeta": {
         "used": true,
@@ -878,7 +875,7 @@
       "providerMeta": {
         "primarySource": "yfinance",
         "companyName": "Microchip Technology",
-        "marketCap": 36373186110.54,
+        "marketCap": 34013976687.5,
         "currency": "USD",
         "yfinanceIncomeColumns": [
           "2026-09-30",
@@ -887,7 +884,7 @@
           "2025-12-31",
           "2025-09-30"
         ],
-        "fetchedAt": "2026-12-04T01:59:31.666Z",
+        "fetchedAt": "2026-12-05T09:01:20.107Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -926,7 +923,7 @@
         "revenue": 3.79,
         "netIncome": 0.88,
         "grossMargin": 57.8,
-        "eps": null
+        "eps": 3.48
       },
       "fiscalQuarterLabel": "2026 Q1",
       "fiscalQuarterDetail": "NXP 2026 Q1",
@@ -941,7 +938,7 @@
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-04T01:59:31.666Z"
+        "fetchedAt": "2026-12-05T09:01:20.108Z"
       },
       "overrideMeta": {
         "used": true,
@@ -950,7 +947,7 @@
       "providerMeta": {
         "primarySource": "yfinance",
         "companyName": "NXP Semiconductors",
-        "marketCap": 72293838018.16,
+        "marketCap": 67701434115.21,
         "currency": "USD",
         "yfinanceIncomeColumns": [
           "2026-09-30",
@@ -959,7 +956,7 @@
           "2025-12-31",
           "2025-09-30"
         ],
-        "fetchedAt": "2026-12-04T01:59:31.666Z",
+        "fetchedAt": "2026-12-05T09:01:20.108Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -998,7 +995,7 @@
         "revenue": 3.76,
         "netIncome": 0.29,
         "grossMargin": 37.3,
-        "eps": null
+        "eps": 0.31
       },
       "fiscalQuarterLabel": "2026 Q1",
       "fiscalQuarterDetail": "STMicroelectronics 2026 Q1",
@@ -1013,7 +1010,7 @@
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-04T01:59:31.666Z"
+        "fetchedAt": "2026-12-05T09:01:20.108Z"
       },
       "overrideMeta": {
         "used": true,
@@ -1022,7 +1019,7 @@
       "providerMeta": {
         "primarySource": "yfinance",
         "companyName": "STMicroelectronics",
-        "marketCap": 39985064641.08,
+        "marketCap": 37942096170.8,
         "currency": "USD",
         "yfinanceIncomeColumns": [
           "2026-09-30",
@@ -1033,7 +1030,7 @@
           "2025-06-30",
           "2025-03-31"
         ],
-        "fetchedAt": "2026-12-04T01:59:31.666Z",
+        "fetchedAt": "2026-12-05T09:01:20.108Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -1072,7 +1069,7 @@
         "revenue": 46.32,
         "netIncome": 23.65,
         "grossMargin": 66.4,
-        "eps": null
+        "eps": 147.15
       },
       "fiscalQuarterLabel": "2026 Q1",
       "fiscalQuarterDetail": "TSMC 2026 Q1",
@@ -1089,7 +1086,7 @@
         "notes": [
           "yfinance: normalized from TWD to USD using FX baseline"
         ],
-        "fetchedAt": "2026-12-04T01:59:31.666Z"
+        "fetchedAt": "2026-12-05T09:01:20.108Z"
       },
       "overrideMeta": {
         "used": true,
@@ -1098,7 +1095,7 @@
       "providerMeta": {
         "primarySource": "yfinance",
         "companyName": "TSMC",
-        "marketCap": 1950373169393.7,
+        "marketCap": 1858883804772.97,
         "currency": "USD",
         "yfinanceIncomeColumns": [
           "2026-09-30",
@@ -1108,7 +1105,7 @@
           "2025-09-30",
           "2025-06-30"
         ],
-        "fetchedAt": "2026-12-04T01:59:31.666Z",
+        "fetchedAt": "2026-12-05T09:01:20.108Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -1147,7 +1144,7 @@
         "revenue": 1.9,
         "netIncome": -0.27,
         "grossMargin": 30.1,
-        "eps": null
+        "eps": -0.49
       },
       "fiscalQuarterLabel": "2026 Q1",
       "fiscalQuarterDetail": "GlobalFoundries 2026 Q1",
@@ -1162,7 +1159,7 @@
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-04T01:59:31.666Z"
+        "fetchedAt": "2026-12-05T09:01:20.108Z"
       },
       "overrideMeta": {
         "used": true,
@@ -1171,7 +1168,7 @@
       "providerMeta": {
         "primarySource": "yfinance",
         "companyName": "GlobalFoundries",
-        "marketCap": 22922292229.92,
+        "marketCap": 21511947000.25,
         "currency": "USD",
         "yfinanceIncomeColumns": [
           "2026-09-30",
@@ -1181,7 +1178,7 @@
           "2025-09-30",
           "2025-06-30"
         ],
-        "fetchedAt": "2026-12-04T01:59:31.666Z",
+        "fetchedAt": "2026-12-05T09:01:20.108Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -1220,7 +1217,7 @@
         "revenue": 2.3,
         "netIncome": 0.51,
         "grossMargin": 34,
-        "eps": null
+        "eps": 6.55
       },
       "fiscalQuarterLabel": "2026 Q1",
       "fiscalQuarterDetail": "UMC 2026 Q1",
@@ -1237,7 +1234,7 @@
         "notes": [
           "yfinance: normalized from TWD to USD using FX baseline"
         ],
-        "fetchedAt": "2026-12-04T01:59:31.666Z"
+        "fetchedAt": "2026-12-05T09:01:20.108Z"
       },
       "overrideMeta": {
         "used": true,
@@ -1246,16 +1243,17 @@
       "providerMeta": {
         "primarySource": "yfinance",
         "companyName": "United Microelectronics",
-        "marketCap": 36287777675.12,
+        "marketCap": 34707867903.3,
         "currency": "USD",
         "yfinanceIncomeColumns": [
           "2026-09-30",
           "2026-06-30",
           "2026-03-31",
           "2025-12-31",
-          "2025-09-30"
+          "2025-09-30",
+          "2025-06-30"
         ],
-        "fetchedAt": "2026-12-04T01:59:31.666Z",
+        "fetchedAt": "2026-12-05T09:01:20.108Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -1294,7 +1292,7 @@
         "revenue": 11.66,
         "netIncome": 4.96,
         "grossMargin": 57.4,
-        "eps": null
+        "eps": 12.93
       },
       "fiscalQuarterLabel": "2026 Q1",
       "fiscalQuarterDetail": "ASML 2026 Q1",
@@ -1309,7 +1307,7 @@
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-04T01:59:31.666Z"
+        "fetchedAt": "2026-12-05T09:01:20.108Z"
       },
       "overrideMeta": {
         "used": true,
@@ -1318,7 +1316,7 @@
       "providerMeta": {
         "primarySource": "yfinance",
         "companyName": "ASML Holding",
-        "marketCap": 527336262959.24,
+        "marketCap": 510042559466.09,
         "currency": "USD",
         "yfinanceIncomeColumns": [
           "2026-09-30",
@@ -1327,7 +1325,7 @@
           "2025-12-31",
           "2025-09-30"
         ],
-        "fetchedAt": "2026-12-04T01:59:31.666Z",
+        "fetchedAt": "2026-12-05T09:01:20.108Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -1366,11 +1364,11 @@
         "revenue": 9.12,
         "netIncome": 2.54,
         "grossMargin": 50.3,
-        "eps": null
+        "eps": 3.4
       },
       "fiscalQuarterLabel": "FY2026 Q2",
       "fiscalQuarterDetail": "Applied Materials FY2026 Q2",
-      "lastReportedAt": "2026-07-31",
+      "lastReportedAt": "2026-10-31",
       "nextReportDate": "2027-02-11",
       "refreshMeta": {
         "provider": "yfinance",
@@ -1381,7 +1379,7 @@
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-04T01:59:31.666Z"
+        "fetchedAt": "2026-12-05T09:01:20.108Z"
       },
       "overrideMeta": {
         "used": true,
@@ -1390,9 +1388,10 @@
       "providerMeta": {
         "primarySource": "yfinance",
         "companyName": "Applied Materials",
-        "marketCap": 273061008187.44,
+        "marketCap": 255220942512.53,
         "currency": "USD",
         "yfinanceIncomeColumns": [
+          "2026-10-31",
           "2026-07-31",
           "2026-04-30",
           "2026-01-31",
@@ -1400,10 +1399,10 @@
           "2025-07-31",
           "2025-04-30"
         ],
-        "fetchedAt": "2026-12-04T01:59:31.666Z",
+        "fetchedAt": "2026-12-05T09:01:20.108Z",
         "sector": null,
         "period": null,
-        "latestStatementDate": "2026-07-31"
+        "latestStatementDate": "2026-10-31"
       }
     },
     {
@@ -1439,7 +1438,7 @@
         "revenue": 8.22,
         "netIncome": 2.75,
         "grossMargin": 52.3,
-        "eps": null
+        "eps": 2.19
       },
       "fiscalQuarterLabel": "FY2026 Q3",
       "fiscalQuarterDetail": "Lam Research FY2026 Q3",
@@ -1454,7 +1453,7 @@
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-04T01:59:31.666Z"
+        "fetchedAt": "2026-12-05T09:01:20.108Z"
       },
       "overrideMeta": {
         "used": true,
@@ -1463,7 +1462,7 @@
       "providerMeta": {
         "primarySource": "yfinance",
         "companyName": "Lam Research",
-        "marketCap": 263500130740,
+        "marketCap": 245462101500,
         "currency": "USD",
         "yfinanceIncomeColumns": [
           "2026-09-30",
@@ -1474,7 +1473,7 @@
           "2025-06-30",
           "2025-03-31"
         ],
-        "fetchedAt": "2026-12-04T01:59:31.666Z",
+        "fetchedAt": "2026-12-05T09:01:20.108Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -1513,7 +1512,7 @@
         "revenue": 4.14,
         "netIncome": 1.55,
         "grossMargin": 61.9,
-        "eps": null
+        "eps": 1.18
       },
       "fiscalQuarterLabel": "FY2026 Q3",
       "fiscalQuarterDetail": "KLA FY2026 Q3",
@@ -1528,7 +1527,7 @@
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-04T01:59:31.666Z"
+        "fetchedAt": "2026-12-05T09:01:20.108Z"
       },
       "overrideMeta": {
         "used": true,
@@ -1537,7 +1536,7 @@
       "providerMeta": {
         "primarySource": "yfinance",
         "companyName": "KLA Corporation",
-        "marketCap": 201034074096.15,
+        "marketCap": 189776470705.1,
         "currency": "USD",
         "yfinanceIncomeColumns": [
           "2026-09-30",
@@ -1548,7 +1547,7 @@
           "2025-06-30",
           "2025-03-31"
         ],
-        "fetchedAt": "2026-12-04T01:59:31.666Z",
+        "fetchedAt": "2026-12-05T09:01:20.108Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -1599,7 +1598,7 @@
         "notes": [
           "yfinance: revenue scale mismatch vs baseline"
         ],
-        "fetchedAt": "2026-12-04T01:59:31.666Z"
+        "fetchedAt": "2026-12-05T09:01:20.108Z"
       },
       "overrideMeta": {
         "used": true,
@@ -1608,7 +1607,7 @@
       "providerMeta": {
         "primarySource": "yfinance",
         "companyName": "Micron Technology",
-        "marketCap": 863798505624.3,
+        "marketCap": 825188059691.89,
         "currency": "USD",
         "yfinanceIncomeColumns": [
           "2026-08-31",
@@ -1617,7 +1616,7 @@
           "2025-11-30",
           "2025-08-31"
         ],
-        "fetchedAt": "2026-12-04T01:59:31.666Z",
+        "fetchedAt": "2026-12-05T09:01:20.108Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-08-31"
@@ -1656,7 +1655,7 @@
         "revenue": 2.48,
         "netIncome": 0.55,
         "grossMargin": 72.6,
-        "eps": null
+        "eps": 2.84
       },
       "fiscalQuarterLabel": "FY2026 Q2",
       "fiscalQuarterDetail": "Synopsys FY2026 Q2",
@@ -1671,7 +1670,7 @@
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-04T01:59:31.666Z"
+        "fetchedAt": "2026-12-05T09:01:20.108Z"
       },
       "overrideMeta": {
         "used": true,
@@ -1680,7 +1679,7 @@
       "providerMeta": {
         "primarySource": "yfinance",
         "companyName": "Synopsys",
-        "marketCap": 81627629363.7,
+        "marketCap": 77890717106.01,
         "currency": "USD",
         "yfinanceIncomeColumns": [
           "2026-07-31",
@@ -1690,7 +1689,7 @@
           "2025-07-31",
           "2025-04-30"
         ],
-        "fetchedAt": "2026-12-04T01:59:31.666Z",
+        "fetchedAt": "2026-12-05T09:01:20.108Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-07-31"
@@ -1729,7 +1728,7 @@
         "revenue": 1.63,
         "netIncome": 0.29,
         "grossMargin": 85.6,
-        "eps": null
+        "eps": 1.05
       },
       "fiscalQuarterLabel": "FY2026 Q1",
       "fiscalQuarterDetail": "Cadence FY2026 Q1",
@@ -1744,7 +1743,7 @@
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-04T01:59:31.666Z"
+        "fetchedAt": "2026-12-05T09:01:20.108Z"
       },
       "overrideMeta": {
         "used": true,
@@ -1753,7 +1752,7 @@
       "providerMeta": {
         "primarySource": "yfinance",
         "companyName": "Cadence",
-        "marketCap": 84014849800,
+        "marketCap": 80288781640.26,
         "currency": "USD",
         "yfinanceIncomeColumns": [
           "2026-09-30",
@@ -1762,7 +1761,7 @@
           "2025-12-31",
           "2025-09-30"
         ],
-        "fetchedAt": "2026-12-04T01:59:31.666Z",
+        "fetchedAt": "2026-12-05T09:01:20.108Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -1801,7 +1800,7 @@
         "revenue": 7.57,
         "netIncome": 0.84,
         "grossMargin": 22.1,
-        "eps": null
+        "eps": 11.68
       },
       "fiscalQuarterLabel": "2026 Q1",
       "fiscalQuarterDetail": "ASE 2026 Q1",
@@ -1818,7 +1817,7 @@
         "notes": [
           "yfinance: normalized from TWD to USD using FX baseline"
         ],
-        "fetchedAt": "2026-12-04T01:59:31.666Z"
+        "fetchedAt": "2026-12-05T09:01:20.108Z"
       },
       "overrideMeta": {
         "used": true,
@@ -1827,7 +1826,7 @@
       "providerMeta": {
         "primarySource": "yfinance",
         "companyName": "ASE Group",
-        "marketCap": 78788311384.61,
+        "marketCap": 75432795061.54,
         "currency": "USD",
         "yfinanceIncomeColumns": [
           "2026-09-30",
@@ -1837,7 +1836,7 @@
           "2025-09-30",
           "2025-03-31"
         ],
-        "fetchedAt": "2026-12-04T01:59:31.666Z",
+        "fetchedAt": "2026-12-05T09:01:20.108Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
