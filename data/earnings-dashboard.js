@@ -1,7 +1,7 @@
 window.__EARNINGS_DASHBOARD_DATA__ = {
-  "generatedAt": "2026-12-05T09:01:20.108Z",
+  "generatedAt": "2026-12-06T08:51:53.449Z",
   "source": "yfinance+official",
-  "asOfDate": "2026-12-05",
+  "asOfDate": "2026-12-06",
   "fxRates": {
     "asOf": "2026-12-04 00:00 UTC",
     "base": "USD",
@@ -14,7 +14,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
     },
     "note": "汇率由 Frankfurter 最新中间价换算为 USD，用于跨市场口径统一展示；正式投研场景建议在披露日锁定当日汇率。",
     "source": "Frankfurter",
-    "fetchedAt": "2026-12-05T09:01:05.487Z"
+    "fetchedAt": "2026-12-06T08:51:17.915Z"
   },
   "companies": [
     {
@@ -65,7 +65,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-05T09:01:05.488Z"
+        "fetchedAt": "2026-12-06T08:51:17.916Z"
       },
       "providerMeta": {
         "primarySource": "yfinance",
@@ -80,7 +80,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "2025-10-31",
           "2025-07-31"
         ],
-        "fetchedAt": "2026-12-05T09:01:05.488Z",
+        "fetchedAt": "2026-12-06T08:51:17.916Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-10-31"
@@ -138,7 +138,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-05T09:01:20.106Z"
+        "fetchedAt": "2026-12-06T08:51:53.448Z"
       },
       "overrideMeta": {
         "used": true,
@@ -156,7 +156,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "2025-12-31",
           "2025-09-30"
         ],
-        "fetchedAt": "2026-12-05T09:01:20.106Z",
+        "fetchedAt": "2026-12-06T08:51:53.448Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -195,7 +195,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
         "revenue": 29.59,
         "netIncome": 13.09,
         "grossMargin": 69.1,
-        "eps": 2.68
+        "eps": null
       },
       "fiscalQuarterLabel": "FY2026 Q2",
       "fiscalQuarterDetail": "Broadcom FY2026 Q2",
@@ -210,7 +210,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-05T09:01:20.107Z"
+        "fetchedAt": "2026-12-06T08:51:53.448Z"
       },
       "overrideMeta": {
         "used": true,
@@ -229,7 +229,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "2025-07-31",
           "2025-04-30"
         ],
-        "fetchedAt": "2026-12-05T09:01:20.107Z",
+        "fetchedAt": "2026-12-06T08:51:53.448Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-07-31"
@@ -268,7 +268,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
         "revenue": 10.32,
         "netIncome": 1.25,
         "grossMargin": 50.7,
-        "eps": 1.17
+        "eps": null
       },
       "fiscalQuarterLabel": "FY2026 Q2",
       "fiscalQuarterDetail": "Qualcomm FY2026 Q2",
@@ -283,7 +283,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-05T09:01:20.107Z"
+        "fetchedAt": "2026-12-06T08:51:53.448Z"
       },
       "overrideMeta": {
         "used": true,
@@ -303,7 +303,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "2025-06-30",
           "2025-03-31"
         ],
-        "fetchedAt": "2026-12-05T09:01:20.107Z",
+        "fetchedAt": "2026-12-06T08:51:53.448Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -342,7 +342,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
         "revenue": 1.44,
         "netIncome": 0.13,
         "grossMargin": 97.1,
-        "eps": 0.12
+        "eps": null
       },
       "fiscalQuarterLabel": "FY2026 Q4",
       "fiscalQuarterDetail": "Arm FY2026 Q4",
@@ -357,7 +357,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-05T09:01:20.107Z"
+        "fetchedAt": "2026-12-06T08:51:53.448Z"
       },
       "overrideMeta": {
         "used": true,
@@ -375,7 +375,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "2025-12-31",
           "2025-09-30"
         ],
-        "fetchedAt": "2026-12-05T09:01:20.107Z",
+        "fetchedAt": "2026-12-06T08:51:53.448Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -429,7 +429,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-05T09:01:20.107Z"
+        "fetchedAt": "2026-12-06T08:51:53.448Z"
       },
       "overrideMeta": {
         "used": true,
@@ -447,7 +447,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "2025-10-31",
           "2025-07-31"
         ],
-        "fetchedAt": "2026-12-05T09:01:20.107Z",
+        "fetchedAt": "2026-12-06T08:51:53.448Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-07-31"
@@ -486,7 +486,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
         "revenue": 1.2,
         "netIncome": 0.27,
         "grossMargin": 55.4,
-        "eps": 5.51
+        "eps": null
       },
       "fiscalQuarterLabel": "2026 Q1",
       "fiscalQuarterDetail": "MPS 2026 Q1",
@@ -501,7 +501,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-05T09:01:20.107Z"
+        "fetchedAt": "2026-12-06T08:51:53.448Z"
       },
       "overrideMeta": {
         "used": true,
@@ -520,7 +520,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "2025-09-30",
           "2025-06-30"
         ],
-        "fetchedAt": "2026-12-05T09:01:20.107Z",
+        "fetchedAt": "2026-12-06T08:51:53.448Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -559,7 +559,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
         "revenue": 16.51,
         "netIncome": 3.32,
         "grossMargin": 43,
-        "eps": 0.6
+        "eps": null
       },
       "fiscalQuarterLabel": "2026 Q1",
       "fiscalQuarterDetail": "Intel 2026 Q1",
@@ -574,7 +574,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-05T09:01:20.107Z"
+        "fetchedAt": "2026-12-06T08:51:53.448Z"
       },
       "overrideMeta": {
         "used": true,
@@ -593,7 +593,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "2025-09-30",
           "2025-06-30"
         ],
-        "fetchedAt": "2026-12-05T09:01:20.107Z",
+        "fetchedAt": "2026-12-06T08:51:53.448Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -632,7 +632,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
         "revenue": 6.05,
         "netIncome": 2.42,
         "grossMargin": 64.2,
-        "eps": 2.62
+        "eps": null
       },
       "fiscalQuarterLabel": "2026 Q1",
       "fiscalQuarterDetail": "Texas Instruments 2026 Q1",
@@ -647,7 +647,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-05T09:01:20.107Z"
+        "fetchedAt": "2026-12-06T08:51:53.448Z"
       },
       "overrideMeta": {
         "used": true,
@@ -666,7 +666,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "2025-09-30",
           "2025-06-30"
         ],
-        "fetchedAt": "2026-12-05T09:01:20.107Z",
+        "fetchedAt": "2026-12-06T08:51:53.448Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -705,7 +705,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
         "revenue": 4.02,
         "netIncome": 1.34,
         "grossMargin": 67.3,
-        "eps": 2.74
+        "eps": null
       },
       "fiscalQuarterLabel": "FY2026 Q2",
       "fiscalQuarterDetail": "Analog Devices FY2026 Q2",
@@ -720,7 +720,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-05T09:01:20.107Z"
+        "fetchedAt": "2026-12-06T08:51:53.448Z"
       },
       "overrideMeta": {
         "used": true,
@@ -739,7 +739,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "2025-07-31",
           "2025-04-30"
         ],
-        "fetchedAt": "2026-12-05T09:01:20.107Z",
+        "fetchedAt": "2026-12-06T08:51:53.448Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-07-31"
@@ -778,7 +778,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
         "revenue": 1.72,
         "netIncome": 0.31,
         "grossMargin": 41.4,
-        "eps": 0.79
+        "eps": null
       },
       "fiscalQuarterLabel": "2026 Q1",
       "fiscalQuarterDetail": "onsemi 2026 Q1",
@@ -793,7 +793,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-05T09:01:20.107Z"
+        "fetchedAt": "2026-12-06T08:51:53.448Z"
       },
       "overrideMeta": {
         "used": true,
@@ -812,7 +812,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "2025-09-30",
           "2025-06-30"
         ],
-        "fetchedAt": "2026-12-05T09:01:20.107Z",
+        "fetchedAt": "2026-12-06T08:51:53.448Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -851,7 +851,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
         "revenue": 1.62,
         "netIncome": 0.4,
         "grossMargin": 65.9,
-        "eps": 0.68
+        "eps": null
       },
       "fiscalQuarterLabel": "FY2026 Q4",
       "fiscalQuarterDetail": "Microchip FY2026 Q4",
@@ -866,7 +866,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-05T09:01:20.107Z"
+        "fetchedAt": "2026-12-06T08:51:53.449Z"
       },
       "overrideMeta": {
         "used": true,
@@ -884,7 +884,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "2025-12-31",
           "2025-09-30"
         ],
-        "fetchedAt": "2026-12-05T09:01:20.107Z",
+        "fetchedAt": "2026-12-06T08:51:53.449Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -923,7 +923,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
         "revenue": 3.79,
         "netIncome": 0.88,
         "grossMargin": 57.8,
-        "eps": 3.48
+        "eps": null
       },
       "fiscalQuarterLabel": "2026 Q1",
       "fiscalQuarterDetail": "NXP 2026 Q1",
@@ -938,7 +938,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-05T09:01:20.108Z"
+        "fetchedAt": "2026-12-06T08:51:53.449Z"
       },
       "overrideMeta": {
         "used": true,
@@ -956,7 +956,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "2025-12-31",
           "2025-09-30"
         ],
-        "fetchedAt": "2026-12-05T09:01:20.108Z",
+        "fetchedAt": "2026-12-06T08:51:53.449Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -1010,7 +1010,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-05T09:01:20.108Z"
+        "fetchedAt": "2026-12-06T08:51:53.449Z"
       },
       "overrideMeta": {
         "used": true,
@@ -1030,7 +1030,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "2025-06-30",
           "2025-03-31"
         ],
-        "fetchedAt": "2026-12-05T09:01:20.108Z",
+        "fetchedAt": "2026-12-06T08:51:53.449Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -1069,7 +1069,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
         "revenue": 46.32,
         "netIncome": 23.65,
         "grossMargin": 66.4,
-        "eps": 147.15
+        "eps": null
       },
       "fiscalQuarterLabel": "2026 Q1",
       "fiscalQuarterDetail": "TSMC 2026 Q1",
@@ -1086,7 +1086,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
         "notes": [
           "yfinance: normalized from TWD to USD using FX baseline"
         ],
-        "fetchedAt": "2026-12-05T09:01:20.108Z"
+        "fetchedAt": "2026-12-06T08:51:53.449Z"
       },
       "overrideMeta": {
         "used": true,
@@ -1105,7 +1105,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "2025-09-30",
           "2025-06-30"
         ],
-        "fetchedAt": "2026-12-05T09:01:20.108Z",
+        "fetchedAt": "2026-12-06T08:51:53.449Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -1144,7 +1144,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
         "revenue": 1.9,
         "netIncome": -0.27,
         "grossMargin": 30.1,
-        "eps": -0.49
+        "eps": null
       },
       "fiscalQuarterLabel": "2026 Q1",
       "fiscalQuarterDetail": "GlobalFoundries 2026 Q1",
@@ -1159,7 +1159,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-05T09:01:20.108Z"
+        "fetchedAt": "2026-12-06T08:51:53.449Z"
       },
       "overrideMeta": {
         "used": true,
@@ -1178,7 +1178,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "2025-09-30",
           "2025-06-30"
         ],
-        "fetchedAt": "2026-12-05T09:01:20.108Z",
+        "fetchedAt": "2026-12-06T08:51:53.449Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -1217,7 +1217,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
         "revenue": 2.3,
         "netIncome": 0.51,
         "grossMargin": 34,
-        "eps": 6.55
+        "eps": null
       },
       "fiscalQuarterLabel": "2026 Q1",
       "fiscalQuarterDetail": "UMC 2026 Q1",
@@ -1234,7 +1234,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
         "notes": [
           "yfinance: normalized from TWD to USD using FX baseline"
         ],
-        "fetchedAt": "2026-12-05T09:01:20.108Z"
+        "fetchedAt": "2026-12-06T08:51:53.449Z"
       },
       "overrideMeta": {
         "used": true,
@@ -1250,10 +1250,9 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "2026-06-30",
           "2026-03-31",
           "2025-12-31",
-          "2025-09-30",
-          "2025-06-30"
+          "2025-09-30"
         ],
-        "fetchedAt": "2026-12-05T09:01:20.108Z",
+        "fetchedAt": "2026-12-06T08:51:53.449Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -1292,7 +1291,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
         "revenue": 11.66,
         "netIncome": 4.96,
         "grossMargin": 57.4,
-        "eps": 12.93
+        "eps": null
       },
       "fiscalQuarterLabel": "2026 Q1",
       "fiscalQuarterDetail": "ASML 2026 Q1",
@@ -1307,7 +1306,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-05T09:01:20.108Z"
+        "fetchedAt": "2026-12-06T08:51:53.449Z"
       },
       "overrideMeta": {
         "used": true,
@@ -1325,7 +1324,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "2025-12-31",
           "2025-09-30"
         ],
-        "fetchedAt": "2026-12-05T09:01:20.108Z",
+        "fetchedAt": "2026-12-06T08:51:53.449Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -1364,11 +1363,11 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
         "revenue": 9.12,
         "netIncome": 2.54,
         "grossMargin": 50.3,
-        "eps": 3.4
+        "eps": null
       },
       "fiscalQuarterLabel": "FY2026 Q2",
       "fiscalQuarterDetail": "Applied Materials FY2026 Q2",
-      "lastReportedAt": "2026-10-31",
+      "lastReportedAt": "2026-07-31",
       "nextReportDate": "2027-02-11",
       "refreshMeta": {
         "provider": "yfinance",
@@ -1379,7 +1378,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-05T09:01:20.108Z"
+        "fetchedAt": "2026-12-06T08:51:53.449Z"
       },
       "overrideMeta": {
         "used": true,
@@ -1391,7 +1390,6 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
         "marketCap": 255220942512.53,
         "currency": "USD",
         "yfinanceIncomeColumns": [
-          "2026-10-31",
           "2026-07-31",
           "2026-04-30",
           "2026-01-31",
@@ -1399,10 +1397,10 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "2025-07-31",
           "2025-04-30"
         ],
-        "fetchedAt": "2026-12-05T09:01:20.108Z",
+        "fetchedAt": "2026-12-06T08:51:53.449Z",
         "sector": null,
         "period": null,
-        "latestStatementDate": "2026-10-31"
+        "latestStatementDate": "2026-07-31"
       }
     },
     {
@@ -1453,7 +1451,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-05T09:01:20.108Z"
+        "fetchedAt": "2026-12-06T08:51:53.449Z"
       },
       "overrideMeta": {
         "used": true,
@@ -1473,7 +1471,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "2025-06-30",
           "2025-03-31"
         ],
-        "fetchedAt": "2026-12-05T09:01:20.108Z",
+        "fetchedAt": "2026-12-06T08:51:53.449Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -1512,7 +1510,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
         "revenue": 4.14,
         "netIncome": 1.55,
         "grossMargin": 61.9,
-        "eps": 1.18
+        "eps": null
       },
       "fiscalQuarterLabel": "FY2026 Q3",
       "fiscalQuarterDetail": "KLA FY2026 Q3",
@@ -1527,7 +1525,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-05T09:01:20.108Z"
+        "fetchedAt": "2026-12-06T08:51:53.449Z"
       },
       "overrideMeta": {
         "used": true,
@@ -1547,7 +1545,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "2025-06-30",
           "2025-03-31"
         ],
-        "fetchedAt": "2026-12-05T09:01:20.108Z",
+        "fetchedAt": "2026-12-06T08:51:53.449Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -1598,7 +1596,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
         "notes": [
           "yfinance: revenue scale mismatch vs baseline"
         ],
-        "fetchedAt": "2026-12-05T09:01:20.108Z"
+        "fetchedAt": "2026-12-06T08:51:53.449Z"
       },
       "overrideMeta": {
         "used": true,
@@ -1616,7 +1614,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "2025-11-30",
           "2025-08-31"
         ],
-        "fetchedAt": "2026-12-05T09:01:20.108Z",
+        "fetchedAt": "2026-12-06T08:51:53.449Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-08-31"
@@ -1655,7 +1653,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
         "revenue": 2.48,
         "netIncome": 0.55,
         "grossMargin": 72.6,
-        "eps": 2.84
+        "eps": null
       },
       "fiscalQuarterLabel": "FY2026 Q2",
       "fiscalQuarterDetail": "Synopsys FY2026 Q2",
@@ -1670,7 +1668,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-05T09:01:20.108Z"
+        "fetchedAt": "2026-12-06T08:51:53.449Z"
       },
       "overrideMeta": {
         "used": true,
@@ -1689,7 +1687,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "2025-07-31",
           "2025-04-30"
         ],
-        "fetchedAt": "2026-12-05T09:01:20.108Z",
+        "fetchedAt": "2026-12-06T08:51:53.449Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-07-31"
@@ -1728,7 +1726,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
         "revenue": 1.63,
         "netIncome": 0.29,
         "grossMargin": 85.6,
-        "eps": 1.05
+        "eps": null
       },
       "fiscalQuarterLabel": "FY2026 Q1",
       "fiscalQuarterDetail": "Cadence FY2026 Q1",
@@ -1743,7 +1741,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-05T09:01:20.108Z"
+        "fetchedAt": "2026-12-06T08:51:53.449Z"
       },
       "overrideMeta": {
         "used": true,
@@ -1761,7 +1759,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "2025-12-31",
           "2025-09-30"
         ],
-        "fetchedAt": "2026-12-05T09:01:20.108Z",
+        "fetchedAt": "2026-12-06T08:51:53.449Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -1800,7 +1798,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
         "revenue": 7.57,
         "netIncome": 0.84,
         "grossMargin": 22.1,
-        "eps": 11.68
+        "eps": null
       },
       "fiscalQuarterLabel": "2026 Q1",
       "fiscalQuarterDetail": "ASE 2026 Q1",
@@ -1817,7 +1815,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
         "notes": [
           "yfinance: normalized from TWD to USD using FX baseline"
         ],
-        "fetchedAt": "2026-12-05T09:01:20.108Z"
+        "fetchedAt": "2026-12-06T08:51:53.449Z"
       },
       "overrideMeta": {
         "used": true,
@@ -1836,7 +1834,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "2025-09-30",
           "2025-03-31"
         ],
-        "fetchedAt": "2026-12-05T09:01:20.108Z",
+        "fetchedAt": "2026-12-06T08:51:53.449Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
