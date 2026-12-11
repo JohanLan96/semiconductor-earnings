@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-10T15:22:01.936Z",
+  "generatedAt": "2026-12-11T16:22:51.009Z",
   "runs": [
     {
       "name": "full-yfinance-primary",
       "command": "node scripts/update-data.mjs",
-      "startedAt": "2026-12-10T15:21:40.488Z",
-      "endedAt": "2026-12-10T15:22:01.935Z",
+      "startedAt": "2026-12-11T16:22:34.239Z",
+      "endedAt": "2026-12-11T16:22:51.008Z",
       "exitCode": 0,
       "stdout": "Generated data/earnings-dashboard.json and data/earnings-dashboard.js using yfinance+official.\nWrote data/last-refresh-report.json.\nRefresh stats: {\"fullSuccess\":24,\"partialSuccess\":1,\"fallback\":0}",
       "stderr": "",
       "refreshReport": {
-        "generatedAt": "2026-12-10T15:22:01.928Z",
-        "asOfDate": "2026-12-10",
+        "generatedAt": "2026-12-11T16:22:50.998Z",
+        "asOfDate": "2026-12-11",
         "source": "yfinance+official",
         "mode": "full",
         "tickers": null,
