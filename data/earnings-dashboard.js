@@ -1,7 +1,7 @@
 window.__EARNINGS_DASHBOARD_DATA__ = {
-  "generatedAt": "2026-12-12T15:35:09.527Z",
+  "generatedAt": "2026-12-13T14:25:57.999Z",
   "source": "yfinance+official",
-  "asOfDate": "2026-12-12",
+  "asOfDate": "2026-12-13",
   "fxRates": {
     "asOf": "2026-12-11 00:00 UTC",
     "base": "USD",
@@ -14,7 +14,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
     },
     "note": "汇率由 Frankfurter 最新中间价换算为 USD，用于跨市场口径统一展示；正式投研场景建议在披露日锁定当日汇率。",
     "source": "Frankfurter",
-    "fetchedAt": "2026-12-12T15:34:57.359Z"
+    "fetchedAt": "2026-12-13T14:25:43.153Z"
   },
   "companies": [
     {
@@ -67,7 +67,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
         "notes": [
           "official: NVIDIA official release link not found on newsroom listing page or cache."
         ],
-        "fetchedAt": "2026-12-12T15:34:57.359Z"
+        "fetchedAt": "2026-12-13T14:25:43.154Z"
       },
       "providerMeta": {
         "primarySource": "yfinance",
@@ -81,7 +81,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "2025-10-31",
           "2025-07-31"
         ],
-        "fetchedAt": "2026-12-12T15:34:57.359Z",
+        "fetchedAt": "2026-12-13T14:25:43.154Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-07-31"
@@ -141,7 +141,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
         "notes": [
           "official: AMD official release parse incomplete."
         ],
-        "fetchedAt": "2026-12-12T15:35:09.257Z"
+        "fetchedAt": "2026-12-13T14:25:57.589Z"
       },
       "overrideMeta": {
         "used": true,
@@ -159,7 +159,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "2025-12-31",
           "2025-09-30"
         ],
-        "fetchedAt": "2026-12-12T15:35:09.257Z",
+        "fetchedAt": "2026-12-13T14:25:57.589Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -213,7 +213,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-12T15:35:09.526Z"
+        "fetchedAt": "2026-12-13T14:25:57.998Z"
       },
       "overrideMeta": {
         "used": true,
@@ -232,7 +232,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "2025-07-31",
           "2025-04-30"
         ],
-        "fetchedAt": "2026-12-12T15:35:09.526Z",
+        "fetchedAt": "2026-12-13T14:25:57.998Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-07-31"
@@ -286,7 +286,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-12T15:35:09.526Z"
+        "fetchedAt": "2026-12-13T14:25:57.998Z"
       },
       "overrideMeta": {
         "used": true,
@@ -306,7 +306,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "2025-06-30",
           "2025-03-31"
         ],
-        "fetchedAt": "2026-12-12T15:35:09.526Z",
+        "fetchedAt": "2026-12-13T14:25:57.998Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -360,7 +360,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-12T15:35:09.526Z"
+        "fetchedAt": "2026-12-13T14:25:57.998Z"
       },
       "overrideMeta": {
         "used": true,
@@ -378,7 +378,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "2025-12-31",
           "2025-09-30"
         ],
-        "fetchedAt": "2026-12-12T15:35:09.526Z",
+        "fetchedAt": "2026-12-13T14:25:57.998Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -432,7 +432,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-12T15:35:09.526Z"
+        "fetchedAt": "2026-12-13T14:25:57.998Z"
       },
       "overrideMeta": {
         "used": true,
@@ -450,7 +450,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "2025-10-31",
           "2025-07-31"
         ],
-        "fetchedAt": "2026-12-12T15:35:09.526Z",
+        "fetchedAt": "2026-12-13T14:25:57.998Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-07-31"
@@ -504,7 +504,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-12T15:35:09.526Z"
+        "fetchedAt": "2026-12-13T14:25:57.998Z"
       },
       "overrideMeta": {
         "used": true,
@@ -523,7 +523,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "2025-09-30",
           "2025-06-30"
         ],
-        "fetchedAt": "2026-12-12T15:35:09.526Z",
+        "fetchedAt": "2026-12-13T14:25:57.998Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -577,7 +577,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-12T15:35:09.526Z"
+        "fetchedAt": "2026-12-13T14:25:57.998Z"
       },
       "overrideMeta": {
         "used": true,
@@ -596,7 +596,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "2025-09-30",
           "2025-06-30"
         ],
-        "fetchedAt": "2026-12-12T15:35:09.526Z",
+        "fetchedAt": "2026-12-13T14:25:57.998Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -650,7 +650,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-12T15:35:09.526Z"
+        "fetchedAt": "2026-12-13T14:25:57.999Z"
       },
       "overrideMeta": {
         "used": true,
@@ -669,7 +669,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "2025-09-30",
           "2025-06-30"
         ],
-        "fetchedAt": "2026-12-12T15:35:09.526Z",
+        "fetchedAt": "2026-12-13T14:25:57.999Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -723,7 +723,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-12T15:35:09.526Z"
+        "fetchedAt": "2026-12-13T14:25:57.999Z"
       },
       "overrideMeta": {
         "used": true,
@@ -742,7 +742,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "2025-07-31",
           "2025-04-30"
         ],
-        "fetchedAt": "2026-12-12T15:35:09.526Z",
+        "fetchedAt": "2026-12-13T14:25:57.999Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-07-31"
@@ -796,7 +796,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-12T15:35:09.526Z"
+        "fetchedAt": "2026-12-13T14:25:57.999Z"
       },
       "overrideMeta": {
         "used": true,
@@ -815,7 +815,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "2025-09-30",
           "2025-06-30"
         ],
-        "fetchedAt": "2026-12-12T15:35:09.526Z",
+        "fetchedAt": "2026-12-13T14:25:57.999Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -869,7 +869,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-12T15:35:09.526Z"
+        "fetchedAt": "2026-12-13T14:25:57.999Z"
       },
       "overrideMeta": {
         "used": true,
@@ -887,7 +887,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "2025-12-31",
           "2025-09-30"
         ],
-        "fetchedAt": "2026-12-12T15:35:09.526Z",
+        "fetchedAt": "2026-12-13T14:25:57.999Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -941,7 +941,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-12T15:35:09.526Z"
+        "fetchedAt": "2026-12-13T14:25:57.999Z"
       },
       "overrideMeta": {
         "used": true,
@@ -959,7 +959,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "2025-12-31",
           "2025-09-30"
         ],
-        "fetchedAt": "2026-12-12T15:35:09.526Z",
+        "fetchedAt": "2026-12-13T14:25:57.999Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -1013,7 +1013,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-12T15:35:09.526Z"
+        "fetchedAt": "2026-12-13T14:25:57.999Z"
       },
       "overrideMeta": {
         "used": true,
@@ -1033,7 +1033,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "2025-06-30",
           "2025-03-31"
         ],
-        "fetchedAt": "2026-12-12T15:35:09.526Z",
+        "fetchedAt": "2026-12-13T14:25:57.999Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -1089,7 +1089,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
         "notes": [
           "yfinance: normalized from TWD to USD using FX baseline"
         ],
-        "fetchedAt": "2026-12-12T15:35:09.526Z"
+        "fetchedAt": "2026-12-13T14:25:57.999Z"
       },
       "overrideMeta": {
         "used": true,
@@ -1108,7 +1108,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "2025-09-30",
           "2025-06-30"
         ],
-        "fetchedAt": "2026-12-12T15:35:09.526Z",
+        "fetchedAt": "2026-12-13T14:25:57.999Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -1162,7 +1162,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-12T15:35:09.527Z"
+        "fetchedAt": "2026-12-13T14:25:57.999Z"
       },
       "overrideMeta": {
         "used": true,
@@ -1181,7 +1181,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "2025-09-30",
           "2025-06-30"
         ],
-        "fetchedAt": "2026-12-12T15:35:09.527Z",
+        "fetchedAt": "2026-12-13T14:25:57.999Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -1237,7 +1237,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
         "notes": [
           "yfinance: normalized from TWD to USD using FX baseline"
         ],
-        "fetchedAt": "2026-12-12T15:35:09.527Z"
+        "fetchedAt": "2026-12-13T14:25:57.999Z"
       },
       "overrideMeta": {
         "used": true,
@@ -1255,7 +1255,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "2025-12-31",
           "2025-09-30"
         ],
-        "fetchedAt": "2026-12-12T15:35:09.527Z",
+        "fetchedAt": "2026-12-13T14:25:57.999Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -1309,7 +1309,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-12T15:35:09.527Z"
+        "fetchedAt": "2026-12-13T14:25:57.999Z"
       },
       "overrideMeta": {
         "used": true,
@@ -1327,7 +1327,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "2025-12-31",
           "2025-09-30"
         ],
-        "fetchedAt": "2026-12-12T15:35:09.527Z",
+        "fetchedAt": "2026-12-13T14:25:57.999Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -1381,7 +1381,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-12T15:35:09.527Z"
+        "fetchedAt": "2026-12-13T14:25:57.999Z"
       },
       "overrideMeta": {
         "used": true,
@@ -1400,7 +1400,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "2025-07-31",
           "2025-04-30"
         ],
-        "fetchedAt": "2026-12-12T15:35:09.527Z",
+        "fetchedAt": "2026-12-13T14:25:57.999Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-07-31"
@@ -1454,7 +1454,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-12T15:35:09.527Z"
+        "fetchedAt": "2026-12-13T14:25:57.999Z"
       },
       "overrideMeta": {
         "used": true,
@@ -1474,7 +1474,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "2025-06-30",
           "2025-03-31"
         ],
-        "fetchedAt": "2026-12-12T15:35:09.527Z",
+        "fetchedAt": "2026-12-13T14:25:57.999Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -1528,7 +1528,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-12T15:35:09.527Z"
+        "fetchedAt": "2026-12-13T14:25:57.999Z"
       },
       "overrideMeta": {
         "used": true,
@@ -1548,7 +1548,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "2025-06-30",
           "2025-03-31"
         ],
-        "fetchedAt": "2026-12-12T15:35:09.527Z",
+        "fetchedAt": "2026-12-13T14:25:57.999Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -1599,7 +1599,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
         "notes": [
           "yfinance: revenue scale mismatch vs baseline"
         ],
-        "fetchedAt": "2026-12-12T15:35:09.527Z"
+        "fetchedAt": "2026-12-13T14:25:57.999Z"
       },
       "overrideMeta": {
         "used": true,
@@ -1617,7 +1617,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "2025-11-30",
           "2025-08-31"
         ],
-        "fetchedAt": "2026-12-12T15:35:09.527Z",
+        "fetchedAt": "2026-12-13T14:25:57.999Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-08-31"
@@ -1671,7 +1671,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-12T15:35:09.527Z"
+        "fetchedAt": "2026-12-13T14:25:57.999Z"
       },
       "overrideMeta": {
         "used": true,
@@ -1690,7 +1690,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "2025-07-31",
           "2025-04-30"
         ],
-        "fetchedAt": "2026-12-12T15:35:09.527Z",
+        "fetchedAt": "2026-12-13T14:25:57.999Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-07-31"
@@ -1744,7 +1744,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-12T15:35:09.527Z"
+        "fetchedAt": "2026-12-13T14:25:57.999Z"
       },
       "overrideMeta": {
         "used": true,
@@ -1762,7 +1762,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "2025-12-31",
           "2025-09-30"
         ],
-        "fetchedAt": "2026-12-12T15:35:09.527Z",
+        "fetchedAt": "2026-12-13T14:25:57.999Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -1818,7 +1818,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
         "notes": [
           "yfinance: normalized from TWD to USD using FX baseline"
         ],
-        "fetchedAt": "2026-12-12T15:35:09.527Z"
+        "fetchedAt": "2026-12-13T14:25:57.999Z"
       },
       "overrideMeta": {
         "used": true,
@@ -1837,7 +1837,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "2025-09-30",
           "2025-03-31"
         ],
-        "fetchedAt": "2026-12-12T15:35:09.527Z",
+        "fetchedAt": "2026-12-13T14:25:57.999Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
