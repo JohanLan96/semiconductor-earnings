@@ -1,20 +1,20 @@
 window.__EARNINGS_DASHBOARD_DATA__ = {
-  "generatedAt": "2026-12-13T14:25:57.999Z",
+  "generatedAt": "2026-12-14T15:38:11.262Z",
   "source": "yfinance+official",
-  "asOfDate": "2026-12-13",
+  "asOfDate": "2026-12-14",
   "fxRates": {
-    "asOf": "2026-12-11 00:00 UTC",
+    "asOf": "2026-12-14 00:00 UTC",
     "base": "USD",
     "rates": {
       "USD": 1,
       "TWD": 0.031,
-      "KRW": 0.000754,
-      "JPY": 0.006203,
-      "EUR": 1.082005
+      "KRW": 0.000755,
+      "JPY": 0.006178,
+      "EUR": 1.075396
     },
     "note": "汇率由 Frankfurter 最新中间价换算为 USD，用于跨市场口径统一展示；正式投研场景建议在披露日锁定当日汇率。",
     "source": "Frankfurter",
-    "fetchedAt": "2026-12-13T14:25:43.153Z"
+    "fetchedAt": "2026-12-14T15:37:52.795Z"
   },
   "companies": [
     {
@@ -67,12 +67,12 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
         "notes": [
           "official: NVIDIA official release link not found on newsroom listing page or cache."
         ],
-        "fetchedAt": "2026-12-13T14:25:43.154Z"
+        "fetchedAt": "2026-12-14T15:37:52.796Z"
       },
       "providerMeta": {
         "primarySource": "yfinance",
         "companyName": "NVIDIA",
-        "marketCap": 3060719970703.12,
+        "marketCap": 3067799926757.81,
         "currency": "USD",
         "yfinanceIncomeColumns": [
           "2026-07-31",
@@ -81,7 +81,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "2025-10-31",
           "2025-07-31"
         ],
-        "fetchedAt": "2026-12-13T14:25:43.154Z",
+        "fetchedAt": "2026-12-14T15:37:52.796Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-07-31"
@@ -141,7 +141,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
         "notes": [
           "official: AMD official release parse incomplete."
         ],
-        "fetchedAt": "2026-12-13T14:25:57.589Z"
+        "fetchedAt": "2026-12-14T15:38:11.022Z"
       },
       "overrideMeta": {
         "used": true,
@@ -150,7 +150,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
       "providerMeta": {
         "primarySource": "yfinance",
         "companyName": "Advanced Micro Devices",
-        "marketCap": 695590957000.1,
+        "marketCap": 720367290648.25,
         "currency": "USD",
         "yfinanceIncomeColumns": [
           "2026-09-30",
@@ -159,7 +159,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "2025-12-31",
           "2025-09-30"
         ],
-        "fetchedAt": "2026-12-13T14:25:57.589Z",
+        "fetchedAt": "2026-12-14T15:38:11.022Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -213,7 +213,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-13T14:25:57.998Z"
+        "fetchedAt": "2026-12-14T15:38:11.261Z"
       },
       "overrideMeta": {
         "used": true,
@@ -222,7 +222,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
       "providerMeta": {
         "primarySource": "yfinance",
         "companyName": "Broadcom",
-        "marketCap": 1674589298370.15,
+        "marketCap": 1724640883258.08,
         "currency": "USD",
         "yfinanceIncomeColumns": [
           "2026-07-31",
@@ -232,7 +232,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "2025-07-31",
           "2025-04-30"
         ],
-        "fetchedAt": "2026-12-13T14:25:57.998Z",
+        "fetchedAt": "2026-12-14T15:38:11.261Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-07-31"
@@ -286,7 +286,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-13T14:25:57.998Z"
+        "fetchedAt": "2026-12-14T15:38:11.261Z"
       },
       "overrideMeta": {
         "used": true,
@@ -295,7 +295,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
       "providerMeta": {
         "primarySource": "yfinance",
         "companyName": "Qualcomm",
-        "marketCap": 166545493469.24,
+        "marketCap": 164854907836.91,
         "currency": "USD",
         "yfinanceIncomeColumns": [
           "2026-09-30",
@@ -306,7 +306,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "2025-06-30",
           "2025-03-31"
         ],
-        "fetchedAt": "2026-12-13T14:25:57.998Z",
+        "fetchedAt": "2026-12-14T15:38:11.261Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -360,7 +360,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-13T14:25:57.998Z"
+        "fetchedAt": "2026-12-14T15:38:11.261Z"
       },
       "overrideMeta": {
         "used": true,
@@ -369,7 +369,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
       "providerMeta": {
         "primarySource": "yfinance",
         "companyName": "Arm Holdings",
-        "marketCap": 167936496734.62,
+        "marketCap": 171997144775.39,
         "currency": "USD",
         "yfinanceIncomeColumns": [
           "2026-09-30",
@@ -378,7 +378,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "2025-12-31",
           "2025-09-30"
         ],
-        "fetchedAt": "2026-12-13T14:25:57.998Z",
+        "fetchedAt": "2026-12-14T15:38:11.261Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -432,7 +432,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-13T14:25:57.998Z"
+        "fetchedAt": "2026-12-14T15:38:11.261Z"
       },
       "overrideMeta": {
         "used": true,
@@ -441,7 +441,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
       "providerMeta": {
         "primarySource": "yfinance",
         "companyName": "Marvell Technology",
-        "marketCap": 133970725629.3,
+        "marketCap": 140486571293.03,
         "currency": "USD",
         "yfinanceIncomeColumns": [
           "2026-07-31",
@@ -450,7 +450,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "2025-10-31",
           "2025-07-31"
         ],
-        "fetchedAt": "2026-12-13T14:25:57.998Z",
+        "fetchedAt": "2026-12-14T15:38:11.261Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-07-31"
@@ -504,7 +504,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-13T14:25:57.998Z"
+        "fetchedAt": "2026-12-14T15:38:11.261Z"
       },
       "overrideMeta": {
         "used": true,
@@ -513,7 +513,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
       "providerMeta": {
         "primarySource": "yfinance",
         "companyName": "Monolithic Power Systems",
-        "marketCap": 66383487375,
+        "marketCap": 66122091609.38,
         "currency": "USD",
         "yfinanceIncomeColumns": [
           "2026-09-30",
@@ -523,7 +523,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "2025-09-30",
           "2025-06-30"
         ],
-        "fetchedAt": "2026-12-13T14:25:57.998Z",
+        "fetchedAt": "2026-12-14T15:38:11.261Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -577,7 +577,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-13T14:25:57.998Z"
+        "fetchedAt": "2026-12-14T15:38:11.261Z"
       },
       "overrideMeta": {
         "used": true,
@@ -586,7 +586,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
       "providerMeta": {
         "primarySource": "yfinance",
         "companyName": "Intel",
-        "marketCap": 290464758110.05,
+        "marketCap": 288710798377.99,
         "currency": "USD",
         "yfinanceIncomeColumns": [
           "2026-09-30",
@@ -596,7 +596,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "2025-09-30",
           "2025-06-30"
         ],
-        "fetchedAt": "2026-12-13T14:25:57.998Z",
+        "fetchedAt": "2026-12-14T15:38:11.261Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -650,7 +650,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-13T14:25:57.999Z"
+        "fetchedAt": "2026-12-14T15:38:11.261Z"
       },
       "overrideMeta": {
         "used": true,
@@ -659,7 +659,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
       "providerMeta": {
         "primarySource": "yfinance",
         "companyName": "Texas Instruments",
-        "marketCap": 252063547245.81,
+        "marketCap": 248938440495.23,
         "currency": "USD",
         "yfinanceIncomeColumns": [
           "2026-09-30",
@@ -669,7 +669,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "2025-09-30",
           "2025-06-30"
         ],
-        "fetchedAt": "2026-12-13T14:25:57.999Z",
+        "fetchedAt": "2026-12-14T15:38:11.261Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -723,7 +723,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-13T14:25:57.999Z"
+        "fetchedAt": "2026-12-14T15:38:11.261Z"
       },
       "overrideMeta": {
         "used": true,
@@ -732,7 +732,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
       "providerMeta": {
         "primarySource": "yfinance",
         "companyName": "Analog Devices",
-        "marketCap": 163439053135.47,
+        "marketCap": 163144627594,
         "currency": "USD",
         "yfinanceIncomeColumns": [
           "2026-07-31",
@@ -742,7 +742,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "2025-07-31",
           "2025-04-30"
         ],
-        "fetchedAt": "2026-12-13T14:25:57.999Z",
+        "fetchedAt": "2026-12-14T15:38:11.261Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-07-31"
@@ -796,7 +796,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-13T14:25:57.999Z"
+        "fetchedAt": "2026-12-14T15:38:11.261Z"
       },
       "overrideMeta": {
         "used": true,
@@ -805,7 +805,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
       "providerMeta": {
         "primarySource": "yfinance",
         "companyName": "On Semiconductor",
-        "marketCap": 24824672041.73,
+        "marketCap": 24688421579.58,
         "currency": "USD",
         "yfinanceIncomeColumns": [
           "2026-09-30",
@@ -815,7 +815,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "2025-09-30",
           "2025-06-30"
         ],
-        "fetchedAt": "2026-12-13T14:25:57.999Z",
+        "fetchedAt": "2026-12-14T15:38:11.261Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -869,7 +869,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-13T14:25:57.999Z"
+        "fetchedAt": "2026-12-14T15:38:11.261Z"
       },
       "overrideMeta": {
         "used": true,
@@ -878,7 +878,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
       "providerMeta": {
         "primarySource": "yfinance",
         "companyName": "Microchip Technology",
-        "marketCap": 32381305806.5,
+        "marketCap": 32136404759.14,
         "currency": "USD",
         "yfinanceIncomeColumns": [
           "2026-09-30",
@@ -887,7 +887,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "2025-12-31",
           "2025-09-30"
         ],
-        "fetchedAt": "2026-12-13T14:25:57.999Z",
+        "fetchedAt": "2026-12-14T15:38:11.261Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -941,7 +941,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-13T14:25:57.999Z"
+        "fetchedAt": "2026-12-14T15:38:11.261Z"
       },
       "overrideMeta": {
         "used": true,
@@ -950,7 +950,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
       "providerMeta": {
         "primarySource": "yfinance",
         "companyName": "NXP Semiconductors",
-        "marketCap": 63517352976,
+        "marketCap": 62942672471.04,
         "currency": "USD",
         "yfinanceIncomeColumns": [
           "2026-09-30",
@@ -959,7 +959,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "2025-12-31",
           "2025-09-30"
         ],
-        "fetchedAt": "2026-12-13T14:25:57.999Z",
+        "fetchedAt": "2026-12-14T15:38:11.261Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -1013,7 +1013,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-13T14:25:57.999Z"
+        "fetchedAt": "2026-12-14T15:38:11.261Z"
       },
       "overrideMeta": {
         "used": true,
@@ -1022,7 +1022,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
       "providerMeta": {
         "primarySource": "yfinance",
         "companyName": "STMicroelectronics",
-        "marketCap": 36835862464.03,
+        "marketCap": 36853705382.29,
         "currency": "USD",
         "yfinanceIncomeColumns": [
           "2026-09-30",
@@ -1033,7 +1033,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "2025-06-30",
           "2025-03-31"
         ],
-        "fetchedAt": "2026-12-13T14:25:57.999Z",
+        "fetchedAt": "2026-12-14T15:38:11.261Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -1089,7 +1089,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
         "notes": [
           "yfinance: normalized from TWD to USD using FX baseline"
         ],
-        "fetchedAt": "2026-12-13T14:25:57.999Z"
+        "fetchedAt": "2026-12-14T15:38:11.261Z"
       },
       "overrideMeta": {
         "used": true,
@@ -1098,7 +1098,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
       "providerMeta": {
         "primarySource": "yfinance",
         "companyName": "TSMC",
-        "marketCap": 1716566973155.32,
+        "marketCap": 1724580143573.64,
         "currency": "USD",
         "yfinanceIncomeColumns": [
           "2026-09-30",
@@ -1108,7 +1108,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "2025-09-30",
           "2025-06-30"
         ],
-        "fetchedAt": "2026-12-13T14:25:57.999Z",
+        "fetchedAt": "2026-12-14T15:38:11.261Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -1162,7 +1162,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-13T14:25:57.999Z"
+        "fetchedAt": "2026-12-14T15:38:11.261Z"
       },
       "overrideMeta": {
         "used": true,
@@ -1171,7 +1171,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
       "providerMeta": {
         "primarySource": "yfinance",
         "companyName": "GlobalFoundries",
-        "marketCap": 20575432945.25,
+        "marketCap": 20603304957,
         "currency": "USD",
         "yfinanceIncomeColumns": [
           "2026-09-30",
@@ -1181,7 +1181,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "2025-09-30",
           "2025-06-30"
         ],
-        "fetchedAt": "2026-12-13T14:25:57.999Z",
+        "fetchedAt": "2026-12-14T15:38:11.261Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -1237,7 +1237,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
         "notes": [
           "yfinance: normalized from TWD to USD using FX baseline"
         ],
-        "fetchedAt": "2026-12-13T14:25:57.999Z"
+        "fetchedAt": "2026-12-14T15:38:11.261Z"
       },
       "overrideMeta": {
         "used": true,
@@ -1246,7 +1246,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
       "providerMeta": {
         "primarySource": "yfinance",
         "companyName": "United Microelectronics",
-        "marketCap": 33023610432.28,
+        "marketCap": 32020838304.34,
         "currency": "USD",
         "yfinanceIncomeColumns": [
           "2026-09-30",
@@ -1255,7 +1255,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "2025-12-31",
           "2025-09-30"
         ],
-        "fetchedAt": "2026-12-13T14:25:57.999Z",
+        "fetchedAt": "2026-12-14T15:38:11.261Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -1309,7 +1309,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-13T14:25:57.999Z"
+        "fetchedAt": "2026-12-14T15:38:11.262Z"
       },
       "overrideMeta": {
         "used": true,
@@ -1318,7 +1318,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
       "providerMeta": {
         "primarySource": "yfinance",
         "companyName": "ASML Holding",
-        "marketCap": 506095885551.85,
+        "marketCap": 506290523393.48,
         "currency": "USD",
         "yfinanceIncomeColumns": [
           "2026-09-30",
@@ -1327,7 +1327,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "2025-12-31",
           "2025-09-30"
         ],
-        "fetchedAt": "2026-12-13T14:25:57.999Z",
+        "fetchedAt": "2026-12-14T15:38:11.262Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -1381,7 +1381,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-13T14:25:57.999Z"
+        "fetchedAt": "2026-12-14T15:38:11.262Z"
       },
       "overrideMeta": {
         "used": true,
@@ -1390,7 +1390,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
       "providerMeta": {
         "primarySource": "yfinance",
         "companyName": "Applied Materials",
-        "marketCap": 245912035787.42,
+        "marketCap": 241213952487.32,
         "currency": "USD",
         "yfinanceIncomeColumns": [
           "2026-07-31",
@@ -1400,7 +1400,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "2025-07-31",
           "2025-04-30"
         ],
-        "fetchedAt": "2026-12-13T14:25:57.999Z",
+        "fetchedAt": "2026-12-14T15:38:11.262Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-07-31"
@@ -1454,7 +1454,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-13T14:25:57.999Z"
+        "fetchedAt": "2026-12-14T15:38:11.262Z"
       },
       "overrideMeta": {
         "used": true,
@@ -1463,7 +1463,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
       "providerMeta": {
         "primarySource": "yfinance",
         "companyName": "Lam Research",
-        "marketCap": 227536490025.67,
+        "marketCap": 227099291612.17,
         "currency": "USD",
         "yfinanceIncomeColumns": [
           "2026-09-30",
@@ -1474,7 +1474,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "2025-06-30",
           "2025-03-31"
         ],
-        "fetchedAt": "2026-12-13T14:25:57.999Z",
+        "fetchedAt": "2026-12-14T15:38:11.262Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -1528,7 +1528,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-13T14:25:57.999Z"
+        "fetchedAt": "2026-12-14T15:38:11.262Z"
       },
       "overrideMeta": {
         "used": true,
@@ -1537,7 +1537,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
       "providerMeta": {
         "primarySource": "yfinance",
         "companyName": "KLA Corporation",
-        "marketCap": 185150969966.15,
+        "marketCap": 184258423997.61,
         "currency": "USD",
         "yfinanceIncomeColumns": [
           "2026-09-30",
@@ -1548,7 +1548,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "2025-06-30",
           "2025-03-31"
         ],
-        "fetchedAt": "2026-12-13T14:25:57.999Z",
+        "fetchedAt": "2026-12-14T15:38:11.262Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -1599,7 +1599,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
         "notes": [
           "yfinance: revenue scale mismatch vs baseline"
         ],
-        "fetchedAt": "2026-12-13T14:25:57.999Z"
+        "fetchedAt": "2026-12-14T15:38:11.262Z"
       },
       "overrideMeta": {
         "used": true,
@@ -1608,7 +1608,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
       "providerMeta": {
         "primarySource": "yfinance",
         "companyName": "Micron Technology",
-        "marketCap": 858861541362.75,
+        "marketCap": 898845255043.05,
         "currency": "USD",
         "yfinanceIncomeColumns": [
           "2026-08-31",
@@ -1617,7 +1617,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "2025-11-30",
           "2025-08-31"
         ],
-        "fetchedAt": "2026-12-13T14:25:57.999Z",
+        "fetchedAt": "2026-12-14T15:38:11.262Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-08-31"
@@ -1671,7 +1671,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-13T14:25:57.999Z"
+        "fetchedAt": "2026-12-14T15:38:11.262Z"
       },
       "overrideMeta": {
         "used": true,
@@ -1680,7 +1680,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
       "providerMeta": {
         "primarySource": "yfinance",
         "companyName": "Synopsys",
-        "marketCap": 82878375000,
+        "marketCap": 85965830066.68,
         "currency": "USD",
         "yfinanceIncomeColumns": [
           "2026-07-31",
@@ -1690,7 +1690,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "2025-07-31",
           "2025-04-30"
         ],
-        "fetchedAt": "2026-12-13T14:25:57.999Z",
+        "fetchedAt": "2026-12-14T15:38:11.262Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-07-31"
@@ -1744,7 +1744,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-13T14:25:57.999Z"
+        "fetchedAt": "2026-12-14T15:38:11.262Z"
       },
       "overrideMeta": {
         "used": true,
@@ -1753,7 +1753,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
       "providerMeta": {
         "primarySource": "yfinance",
         "companyName": "Cadence",
-        "marketCap": 82393272254.55,
+        "marketCap": 84678845640.26,
         "currency": "USD",
         "yfinanceIncomeColumns": [
           "2026-09-30",
@@ -1762,7 +1762,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "2025-12-31",
           "2025-09-30"
         ],
-        "fetchedAt": "2026-12-13T14:25:57.999Z",
+        "fetchedAt": "2026-12-14T15:38:11.262Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -1818,7 +1818,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
         "notes": [
           "yfinance: normalized from TWD to USD using FX baseline"
         ],
-        "fetchedAt": "2026-12-13T14:25:57.999Z"
+        "fetchedAt": "2026-12-14T15:38:11.262Z"
       },
       "overrideMeta": {
         "used": true,
@@ -1827,7 +1827,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
       "providerMeta": {
         "primarySource": "yfinance",
         "companyName": "ASE Group",
-        "marketCap": 68876306397.05,
+        "marketCap": 68898378430.4,
         "currency": "USD",
         "yfinanceIncomeColumns": [
           "2026-09-30",
@@ -1837,7 +1837,7 @@ window.__EARNINGS_DASHBOARD_DATA__ = {
           "2025-09-30",
           "2025-03-31"
         ],
-        "fetchedAt": "2026-12-13T14:25:57.999Z",
+        "fetchedAt": "2026-12-14T15:38:11.262Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
