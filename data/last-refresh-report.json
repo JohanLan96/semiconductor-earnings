@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T07:17:18.910Z",
-  "asOfDate": "2026-12-17",
+  "generatedAt": "2026-12-18T06:33:35.514Z",
+  "asOfDate": "2026-12-18",
   "source": "yfinance+official",
   "mode": "full",
   "tickers": null,
@@ -43,11 +43,9 @@
       "refreshStatus": "full",
       "primarySource": "yfinance",
       "hasMetrics": true,
-      "lastReportedAt": "2026-07-31",
+      "lastReportedAt": "2026-10-31",
       "nextReportDate": "2027-02-24",
-      "notes": [
-        "official: NVIDIA official release link not found on newsroom listing page or cache."
-      ]
+      "notes": []
     },
     {
       "ticker": "AMD",
@@ -57,9 +55,7 @@
       "hasMetrics": true,
       "lastReportedAt": "2026-09-30",
       "nextReportDate": "2027-02-02",
-      "notes": [
-        "official: AMD official release parse incomplete."
-      ]
+      "notes": []
     },
     {
       "ticker": "AVGO",
@@ -67,7 +63,7 @@
       "refreshStatus": "full",
       "primarySource": "yfinance",
       "hasMetrics": true,
-      "lastReportedAt": "2026-07-31",
+      "lastReportedAt": "2026-10-31",
       "nextReportDate": "2027-03-03",
       "notes": []
     },
@@ -97,7 +93,7 @@
       "refreshStatus": "full",
       "primarySource": "yfinance",
       "hasMetrics": true,
-      "lastReportedAt": "2026-07-31",
+      "lastReportedAt": "2026-10-31",
       "nextReportDate": "2027-03-04",
       "notes": []
     },
@@ -137,7 +133,7 @@
       "refreshStatus": "full",
       "primarySource": "yfinance",
       "hasMetrics": true,
-      "lastReportedAt": "2026-07-31",
+      "lastReportedAt": "2026-10-31",
       "nextReportDate": "2027-02-17",
       "notes": []
     },
@@ -231,7 +227,7 @@
       "refreshStatus": "full",
       "primarySource": "yfinance",
       "hasMetrics": true,
-      "lastReportedAt": "2026-07-31",
+      "lastReportedAt": "2026-10-31",
       "nextReportDate": "2027-02-11",
       "notes": []
     },
