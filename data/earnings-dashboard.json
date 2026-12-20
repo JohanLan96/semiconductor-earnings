@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-19T06:11:00.626Z",
+  "generatedAt": "2026-12-20T06:17:01.460Z",
   "source": "yfinance+official",
-  "asOfDate": "2026-12-19",
+  "asOfDate": "2026-12-20",
   "fxRates": {
     "asOf": "2026-12-18 00:00 UTC",
     "base": "USD",
@@ -14,7 +14,7 @@
     },
     "note": "汇率由 Frankfurter 最新中间价换算为 USD，用于跨市场口径统一展示；正式投研场景建议在披露日锁定当日汇率。",
     "source": "Frankfurter",
-    "fetchedAt": "2026-12-19T06:10:49.765Z"
+    "fetchedAt": "2026-12-20T06:16:47.219Z"
   },
   "companies": [
     {
@@ -65,7 +65,7 @@
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-19T06:10:49.766Z"
+        "fetchedAt": "2026-12-20T06:16:47.220Z"
       },
       "providerMeta": {
         "primarySource": "yfinance",
@@ -80,7 +80,7 @@
           "2025-10-31",
           "2025-07-31"
         ],
-        "fetchedAt": "2026-12-19T06:10:49.766Z",
+        "fetchedAt": "2026-12-20T06:16:47.220Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-10-31"
@@ -138,7 +138,7 @@
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-19T06:11:00.625Z"
+        "fetchedAt": "2026-12-20T06:17:01.459Z"
       },
       "overrideMeta": {
         "used": true,
@@ -156,7 +156,7 @@
           "2025-12-31",
           "2025-09-30"
         ],
-        "fetchedAt": "2026-12-19T06:11:00.625Z",
+        "fetchedAt": "2026-12-20T06:17:01.459Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -210,7 +210,7 @@
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-19T06:11:00.625Z"
+        "fetchedAt": "2026-12-20T06:17:01.459Z"
       },
       "overrideMeta": {
         "used": true,
@@ -230,7 +230,7 @@
           "2025-07-31",
           "2025-04-30"
         ],
-        "fetchedAt": "2026-12-19T06:11:00.625Z",
+        "fetchedAt": "2026-12-20T06:17:01.459Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-10-31"
@@ -284,7 +284,7 @@
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-19T06:11:00.625Z"
+        "fetchedAt": "2026-12-20T06:17:01.459Z"
       },
       "overrideMeta": {
         "used": true,
@@ -304,7 +304,7 @@
           "2025-06-30",
           "2025-03-31"
         ],
-        "fetchedAt": "2026-12-19T06:11:00.625Z",
+        "fetchedAt": "2026-12-20T06:17:01.459Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -358,7 +358,7 @@
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-19T06:11:00.625Z"
+        "fetchedAt": "2026-12-20T06:17:01.459Z"
       },
       "overrideMeta": {
         "used": true,
@@ -376,7 +376,7 @@
           "2025-12-31",
           "2025-09-30"
         ],
-        "fetchedAt": "2026-12-19T06:11:00.625Z",
+        "fetchedAt": "2026-12-20T06:17:01.459Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -430,7 +430,7 @@
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-19T06:11:00.625Z"
+        "fetchedAt": "2026-12-20T06:17:01.459Z"
       },
       "overrideMeta": {
         "used": true,
@@ -439,7 +439,7 @@
       "providerMeta": {
         "primarySource": "yfinance",
         "companyName": "Marvell Technology",
-        "marketCap": 157676142853.49,
+        "marketCap": 157555391511.59,
         "currency": "USD",
         "yfinanceIncomeColumns": [
           "2026-10-31",
@@ -449,7 +449,7 @@
           "2025-10-31",
           "2025-07-31"
         ],
-        "fetchedAt": "2026-12-19T06:11:00.625Z",
+        "fetchedAt": "2026-12-20T06:17:01.459Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-10-31"
@@ -503,7 +503,7 @@
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-19T06:11:00.625Z"
+        "fetchedAt": "2026-12-20T06:17:01.459Z"
       },
       "overrideMeta": {
         "used": true,
@@ -522,7 +522,7 @@
           "2025-09-30",
           "2025-06-30"
         ],
-        "fetchedAt": "2026-12-19T06:11:00.625Z",
+        "fetchedAt": "2026-12-20T06:17:01.459Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -576,7 +576,7 @@
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-19T06:11:00.625Z"
+        "fetchedAt": "2026-12-20T06:17:01.459Z"
       },
       "overrideMeta": {
         "used": true,
@@ -595,7 +595,7 @@
           "2025-09-30",
           "2025-06-30"
         ],
-        "fetchedAt": "2026-12-19T06:11:00.625Z",
+        "fetchedAt": "2026-12-20T06:17:01.459Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -649,7 +649,7 @@
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-19T06:11:00.625Z"
+        "fetchedAt": "2026-12-20T06:17:01.459Z"
       },
       "overrideMeta": {
         "used": true,
@@ -668,7 +668,7 @@
           "2025-09-30",
           "2025-06-30"
         ],
-        "fetchedAt": "2026-12-19T06:11:00.625Z",
+        "fetchedAt": "2026-12-20T06:17:01.459Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -722,7 +722,7 @@
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-19T06:11:00.625Z"
+        "fetchedAt": "2026-12-20T06:17:01.459Z"
       },
       "overrideMeta": {
         "used": true,
@@ -742,7 +742,7 @@
           "2025-07-31",
           "2025-04-30"
         ],
-        "fetchedAt": "2026-12-19T06:11:00.625Z",
+        "fetchedAt": "2026-12-20T06:17:01.459Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-10-31"
@@ -796,7 +796,7 @@
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-19T06:11:00.625Z"
+        "fetchedAt": "2026-12-20T06:17:01.459Z"
       },
       "overrideMeta": {
         "used": true,
@@ -815,7 +815,7 @@
           "2025-09-30",
           "2025-06-30"
         ],
-        "fetchedAt": "2026-12-19T06:11:00.625Z",
+        "fetchedAt": "2026-12-20T06:17:01.459Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -869,7 +869,7 @@
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-19T06:11:00.625Z"
+        "fetchedAt": "2026-12-20T06:17:01.459Z"
       },
       "overrideMeta": {
         "used": true,
@@ -887,7 +887,7 @@
           "2025-12-31",
           "2025-09-30"
         ],
-        "fetchedAt": "2026-12-19T06:11:00.625Z",
+        "fetchedAt": "2026-12-20T06:17:01.459Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -941,7 +941,7 @@
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-19T06:11:00.625Z"
+        "fetchedAt": "2026-12-20T06:17:01.460Z"
       },
       "overrideMeta": {
         "used": true,
@@ -961,7 +961,7 @@
           "2025-06-30",
           "2025-03-31"
         ],
-        "fetchedAt": "2026-12-19T06:11:00.625Z",
+        "fetchedAt": "2026-12-20T06:17:01.460Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -1015,7 +1015,7 @@
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-19T06:11:00.625Z"
+        "fetchedAt": "2026-12-20T06:17:01.460Z"
       },
       "overrideMeta": {
         "used": true,
@@ -1035,7 +1035,7 @@
           "2025-06-30",
           "2025-03-31"
         ],
-        "fetchedAt": "2026-12-19T06:11:00.625Z",
+        "fetchedAt": "2026-12-20T06:17:01.460Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -1091,7 +1091,7 @@
         "notes": [
           "yfinance: normalized from TWD to USD using FX baseline"
         ],
-        "fetchedAt": "2026-12-19T06:11:00.625Z"
+        "fetchedAt": "2026-12-20T06:17:01.460Z"
       },
       "overrideMeta": {
         "used": true,
@@ -1110,7 +1110,7 @@
           "2025-09-30",
           "2025-06-30"
         ],
-        "fetchedAt": "2026-12-19T06:11:00.625Z",
+        "fetchedAt": "2026-12-20T06:17:01.460Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -1164,7 +1164,7 @@
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-19T06:11:00.625Z"
+        "fetchedAt": "2026-12-20T06:17:01.460Z"
       },
       "overrideMeta": {
         "used": true,
@@ -1183,7 +1183,7 @@
           "2025-09-30",
           "2025-06-30"
         ],
-        "fetchedAt": "2026-12-19T06:11:00.625Z",
+        "fetchedAt": "2026-12-20T06:17:01.460Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -1239,7 +1239,7 @@
         "notes": [
           "yfinance: normalized from TWD to USD using FX baseline"
         ],
-        "fetchedAt": "2026-12-19T06:11:00.625Z"
+        "fetchedAt": "2026-12-20T06:17:01.460Z"
       },
       "overrideMeta": {
         "used": true,
@@ -1258,7 +1258,7 @@
           "2025-09-30",
           "2025-03-31"
         ],
-        "fetchedAt": "2026-12-19T06:11:00.625Z",
+        "fetchedAt": "2026-12-20T06:17:01.460Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -1312,7 +1312,7 @@
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-19T06:11:00.625Z"
+        "fetchedAt": "2026-12-20T06:17:01.460Z"
       },
       "overrideMeta": {
         "used": true,
@@ -1330,7 +1330,7 @@
           "2025-12-31",
           "2025-09-30"
         ],
-        "fetchedAt": "2026-12-19T06:11:00.625Z",
+        "fetchedAt": "2026-12-20T06:17:01.460Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -1384,7 +1384,7 @@
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-19T06:11:00.625Z"
+        "fetchedAt": "2026-12-20T06:17:01.460Z"
       },
       "overrideMeta": {
         "used": true,
@@ -1404,7 +1404,7 @@
           "2025-07-31",
           "2025-04-30"
         ],
-        "fetchedAt": "2026-12-19T06:11:00.625Z",
+        "fetchedAt": "2026-12-20T06:17:01.460Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-10-31"
@@ -1458,7 +1458,7 @@
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-19T06:11:00.625Z"
+        "fetchedAt": "2026-12-20T06:17:01.460Z"
       },
       "overrideMeta": {
         "used": true,
@@ -1478,7 +1478,7 @@
           "2025-06-30",
           "2025-03-31"
         ],
-        "fetchedAt": "2026-12-19T06:11:00.625Z",
+        "fetchedAt": "2026-12-20T06:17:01.460Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -1532,7 +1532,7 @@
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-19T06:11:00.625Z"
+        "fetchedAt": "2026-12-20T06:17:01.460Z"
       },
       "overrideMeta": {
         "used": true,
@@ -1552,7 +1552,7 @@
           "2025-06-30",
           "2025-03-31"
         ],
-        "fetchedAt": "2026-12-19T06:11:00.625Z",
+        "fetchedAt": "2026-12-20T06:17:01.460Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -1590,7 +1590,7 @@
       "metrics": null,
       "fiscalQuarterLabel": "FY2026 Q3",
       "fiscalQuarterDetail": "Micron FY2026 Q3",
-      "lastReportedAt": "2026-08-31",
+      "lastReportedAt": "2026-11-30",
       "nextReportDate": "2027-03-24",
       "refreshMeta": {
         "provider": "yfinance",
@@ -1603,7 +1603,7 @@
         "notes": [
           "yfinance: revenue scale mismatch vs baseline"
         ],
-        "fetchedAt": "2026-12-19T06:11:00.625Z"
+        "fetchedAt": "2026-12-20T06:17:01.460Z"
       },
       "overrideMeta": {
         "used": true,
@@ -1612,19 +1612,20 @@
       "providerMeta": {
         "primarySource": "yfinance",
         "companyName": "Micron Technology",
-        "marketCap": 915176976432.14,
+        "marketCap": 911726328113.34,
         "currency": "USD",
         "yfinanceIncomeColumns": [
+          "2026-11-30",
           "2026-08-31",
           "2026-05-31",
           "2026-02-28",
           "2025-11-30",
           "2025-08-31"
         ],
-        "fetchedAt": "2026-12-19T06:11:00.625Z",
+        "fetchedAt": "2026-12-20T06:17:01.460Z",
         "sector": null,
         "period": null,
-        "latestStatementDate": "2026-08-31"
+        "latestStatementDate": "2026-11-30"
       }
     },
     {
@@ -1675,7 +1676,7 @@
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-19T06:11:00.625Z"
+        "fetchedAt": "2026-12-20T06:17:01.460Z"
       },
       "overrideMeta": {
         "used": true,
@@ -1684,7 +1685,7 @@
       "providerMeta": {
         "primarySource": "yfinance",
         "companyName": "Synopsys",
-        "marketCap": 91619662930.3,
+        "marketCap": 91506060799.7,
         "currency": "USD",
         "yfinanceIncomeColumns": [
           "2026-10-31",
@@ -1695,7 +1696,7 @@
           "2025-07-31",
           "2025-04-30"
         ],
-        "fetchedAt": "2026-12-19T06:11:00.625Z",
+        "fetchedAt": "2026-12-20T06:17:01.460Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-10-31"
@@ -1749,7 +1750,7 @@
           "yfinance": true
         },
         "notes": [],
-        "fetchedAt": "2026-12-19T06:11:00.626Z"
+        "fetchedAt": "2026-12-20T06:17:01.460Z"
       },
       "overrideMeta": {
         "used": true,
@@ -1767,7 +1768,7 @@
           "2025-12-31",
           "2025-09-30"
         ],
-        "fetchedAt": "2026-12-19T06:11:00.626Z",
+        "fetchedAt": "2026-12-20T06:17:01.460Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
@@ -1823,7 +1824,7 @@
         "notes": [
           "yfinance: normalized from TWD to USD using FX baseline"
         ],
-        "fetchedAt": "2026-12-19T06:11:00.626Z"
+        "fetchedAt": "2026-12-20T06:17:01.460Z"
       },
       "overrideMeta": {
         "used": true,
@@ -1842,7 +1843,7 @@
           "2025-09-30",
           "2025-03-31"
         ],
-        "fetchedAt": "2026-12-19T06:11:00.626Z",
+        "fetchedAt": "2026-12-20T06:17:01.460Z",
         "sector": null,
         "period": null,
         "latestStatementDate": "2026-09-30"
